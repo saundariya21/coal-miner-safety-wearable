@@ -1,7 +1,7 @@
 # Transparent OLED Wearable for Coal Miners
 
 Final year B.Tech (IT) project, Easwari Engineering College, 2024-2025.
-Team: Priyadharshini R, Saundariya C.
+
 
 ## Overview
 A wearable safety system that monitors hazards in coal mines and alerts miners.
