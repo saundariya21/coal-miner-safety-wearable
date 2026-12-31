@@ -24,6 +24,6 @@ It is a cleaned-up version of the sample code in the report. Device firmware and
     python src/monitor.py
     ## Photos
 
-![Wearable hardware](hardware(1).jpg)
+![Wearable hardware](<hardware (1).jpg>)
 ![Real-time readings on the OLED](oled-realtime.jpg)
 ![Predicted temperature on the OLED](oled-predicted.jpg)
